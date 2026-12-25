@@ -2,14 +2,6 @@
 
 I'm a computer science undergraduate at Sreyas Institute of Engineering and Technology in Hyderabad. I build web applications and study data structures and algorithms in Java.
 
-## What I'm building
-
-**DocuDrive** · React, FastAPI, SQLite, PyMuPDF and Tesseract
-
-I wanted to turn college notices into calendar events without typing every date by hand. DocuDrive reads text and scanned PDFs, then lets students check the dates before adding them to a personal or shared calendar.
-
-One tricky case was a notice that listed “25th and 26th December” together. The parser now reads both dates and separates them from the date the notice was issued.
-
 ## Selected public projects
 
 | Project | What it does | Tools |
